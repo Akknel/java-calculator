@@ -1,1 +1,2 @@
 # Java Calculator
+Planned features
