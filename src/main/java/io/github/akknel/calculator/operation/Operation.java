@@ -4,7 +4,9 @@ import java.math.BigDecimal;
 import java.util.function.BinaryOperator;
 
 public enum Operation {
-    ADD('+', (a, b) -> a.add(b));
+    ADD('+', (a, b) -> a.add(b)),
+    SUBTRACT( '-', (a, b) -> a.subtract(b)),
+    MULTIPLY('*', (a, b) -> a.multiply(b));
 
     private final char symbol;
     private final BinaryOperator<BigDecimal> calculation;
